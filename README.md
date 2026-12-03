@@ -8,4 +8,5 @@ GeoIP:      -g if GeoLite2-Country/City.mmdb cannot be found on standard locatio
 
 Can be used via cron to generate a simple webpage with fail2ban statistics on a daily basis.
 
-Was written in RUST by Claude, prompted by me ;)
+This was written in RUST by Claude.ai, prompted by me ;)
+Inspired by endlessh scoreboard by demu.red which will follow soon as Rust-Version because I can't get the original to work anymore :(
