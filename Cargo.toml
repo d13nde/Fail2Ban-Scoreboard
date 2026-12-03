@@ -1,0 +1,12 @@
+[package]
+name = "fail2ban-scoreboard"
+version = "1.0"
+edition = "2026"
+
+[dependencies]
+maxminddb = "0.24"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
