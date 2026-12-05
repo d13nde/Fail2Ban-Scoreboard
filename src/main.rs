@@ -88,7 +88,7 @@ fn parse_args() -> Config {
             }
             "-o" | "--out" => cfg.out = next("--out"),
             "-d" | "--days" => cfg.days = next("--days").parse().unwrap_or(7),
-            "-t" | "--top" => cfg.top = next("--top").parse().unwrap_or(50),
+            "-t" | "--top" => cfg.top = next("--top").parse().unwrap_or(20),
             "-g" | "--geoip" => cfg.geoip = Some(next("--geoip")),
             "-h" | "--help" => {
                 println!(
